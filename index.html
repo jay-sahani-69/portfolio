@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arjit Sahani | Tactical Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Roboto+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-container">
+            <div class="loading-text">
+                <span class="loading-line">SYSTEM INITIALIZING...</span>
+                <span class="loading-line glitch-text" id="glitch-text">INITIALIZING AGENT: ARJIT SAHANI</span>
+                <span class="loading-line">SECURITY CLEARANCE: LEVEL 5</span>
+                <div class="loading-bar-container">
+                    <div class="loading-bar"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content" class="hidden">
+        <!-- Navigation -->
+        <nav class="tactical-nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <span class="agent-tag">AS</span>
+                    <span class="agent-name">ARJIT SAHANI</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#home" class="nav-link active">HOME</a>
+                    <a href="#education" class="nav-link">CAREER</a>
+                    <a href="#skills" class="nav-link">LOADOUT</a>
+                    <a href="#projects" class="nav-link">OPERATIONS</a>
+                    <a href="#contact" class="nav-link">DEPLOY</a>
+                </div>
+                <div class="nav-hud">
+                    <div class="hud-indicator" id="connection-status">
+                        <span class="status-dot"></span>
+                        <span class="status-text">ONLINE</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Sections -->
+        <main>
+            <!-- Hero Section -->
+            <section id="home" class="hero-section">
+                <div class="hero-background">
+                    <div class="grid-overlay"></div>
+                    <div class="radar-scan"></div>
+                    <div class="particles"></div>
+                </div>
+                
+                <div class="hero-content">
+                    <div class="agent-frame">
+                        <div class="agent-badge">
+                            <div class="badge-inner">
+                                <span class="badge-text">CLASSIFIED</span>
+                            </div>
+                        </div>
+                        
+                        <div class="agent-info">
+                            <h1 class="agent-name-display">ARJIT SAHANI</h1>
+                            <div class="agent-role">
+                                <span class="role-badge">FULL STACK DEVELOPER</span>
+                                <span class="role-separator">|</span>
+                                <span class="role-badge">ML ENGINEER</span>
+                            </div>
+                            <div class="agent-tagline" id="typewriter-container">
+                                <span class="tagline-prefix">DEPLOYING:</span>
+                                <span class="typewriter-text" id="typewriter"></span>
+                            </div>
+                        </div>
+
+                        <div class="agent-stats">
+                            <div class="stat-card">
+                                <div class="stat-label">CODE INTEGRITY</div>
+                                <div class="stat-value">98%</div>
+                                <div class="stat-bar">
+                                    <div class="stat-fill code-fill"></div>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-label">SYSTEM STABILITY</div>
+                                <div class="stat-value">95%</div>
+                                <div class="stat-bar">
+                                    <div class="stat-fill stability-fill"></div>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-label">INNOVATION LEVEL</div>
+                                <div class="stat-value">92%</div>
+                                <div class="stat-bar">
+                                    <div class="stat-fill innovation-fill"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="agent-actions">
+                            <button class="tactical-btn" onclick="scrollToSection('projects')">
+                                <span class="btn-text">VIEW OPERATIONS</span>
+                                <span class="btn-glow"></span>
+                            </button>
+                            <button class="tactical-btn secondary" onclick="scrollToSection('contact')">
+                                <span class="btn-text">DEPLOY COMMUNICATION</span>
+                                <span class="btn-glow"></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section id="education" class="timeline-section">
+                <div class="section-header">
+                    <h2 class="section-title">CAREER TIMELINE</h2>
+                    <div class="section-subtitle">ACADEMIC PROGRESSION</div>
+                </div>
+                
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <div class="timeline-badge">SSVM</div>
+                            <h3>Secondary Education</h3>
+                            <p class="timeline-period">2018 - 2020</p>
+                            <p class="timeline-desc">Foundation in Computer Science and Mathematics</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <div class="timeline-badge">IHSE</div>
+                            <h3>Higher Secondary</h3>
+                            <p class="timeline-period">2020 - 2022</p>
+                            <p class="timeline-desc">Advanced Programming and Data Structures</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="skills-section">
+                <div class="section-header">
+                    <h2 class="section-title">TACTICAL LOADOUT</h2>
+                    <div class="section-subtitle">COMBAT READINESS</div>
+                </div>
+
+                <div class="skills-container">
+                    <div class="loadout-category">
+                        <h3 class="category-title">PRIMARY WEAPON</h3>
+                        <p class="category-desc">Core Programming Arsenal</p>
+                        
+                        <div class="skill-grid">
+                            <div class="skill-card" data-skill="Java">
+                                <div class="skill-header">
+                                    <span class="skill-name">JAVA</span>
+                                    <span class="skill-level">ADVANCED</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width: 90%"></div>
+                                </div>
+                                <div class="skill-details">
+                                    <p>Enterprise-grade applications, OOP principles, JVM ecosystem</p>
+                                </div>
+                            </div>
+
+                            <div class="skill-card" data-skill="DSA">
+                                <div class="skill-header">
+                                    <span class="skill-name">DATA STRUCTURES & ALGORITHMS</span>
+                                    <span class="skill-level">EXPERT</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width: 95%"></div>
+                                </div>
+                                <div class="skill-details">
+                                    <p>Complex problem solving, optimization, algorithmic thinking</p>
+                                </div>
+                            </div>
+
+                            <div class="skill-card" data-skill="Python">
+                                <div class="skill-header">
+                                    <span class="skill-name">PYTHON</span>
+                                    <span class="skill-level">PROFICIENT</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width: 85%"></div>
+                                </div>
+                                <div class="skill-details">
+                                    <p>Machine learning, automation, data analysis, scripting</p>
+                                </div>
+                            </div>
+
+                            <div class="skill-card" data-skill="ML">
+                                <div class="skill-header">
+                                    <span class="skill-name">MACHINE LEARNING</span>
+                                    <span class="skill-level">ADVANCED</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width: 88%"></div>
+                                </div>
+                                <div class="skill-details">
+                                    <p>Neural networks, predictive modeling, data-driven solutions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="loadout-category">
+                        <h3 class="category-title">SECONDARY WEAPON</h3>
+                        <p class="category-desc">Web Development Arsenal</p>
+                        
+                        <div class="skill-grid">
+                            <div class="skill-card" data-skill="MongoDB">
+                                <div class="skill-header">
+                                    <span class="skill-name">MONGODB</span>
+                                    <span class="skill-level">PROFICIENT</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width: 85%"></div>
+                                </div>
+                                <div class="skill-details">
+                                    <p>NoSQL databases, document storage, scalable data solutions</p>
+                                </div>
+                            </div>
+
+                            <div class="skill-card" data-skill="Express">
+                                <div class="skill-header">
+                                    <span class="skill-name">EXPRESS</span>
+                                    <span class="skill-level">ADVANCED</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width: 90%"></div>
+                                </div>
+                                <div class="skill-details">
+                                    <p>RESTful APIs, middleware, server-side development</p>
+                                </div>
+                            </div>
+
+                            <div class="skill-card" data-skill="React">
+                                <div class="skill-header">
+                                    <span class="skill-name">REACT</span>
+                                    <span class="skill-level">ADVANCED</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width: 92%"></div>
+                                </div>
+                                <div class="skill-details">
+                                    <p>Component architecture, state management, modern UI/UX</p>
+                                </div>
+                            </div>
+
+                            <div class="skill-card" data-skill="Node">
+                                <div class="skill-header">
+                                    <span class="skill-name">NODE.JS</span>
+                                    <span class="skill-level">PROFICIENT</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width: 87%"></div>
+                                </div>
+                                <div class="skill-details">
+                                    <p>Server-side JavaScript, event-driven architecture</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="loadout-category">
+                        <h3 class="category-title">AGENT ABILITIES</h3>
+                        <p class="category-desc">Soft Skills & Tactical Awareness</p>
+                        
+                        <div class="skill-grid">
+                            <div class="skill-card" data-skill="Communication">
+                                <div class="skill-header">
+                                    <span class="skill-name">COMMUNICATION</span>
+                                    <span class="skill-level">EXCELLENT</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width: 95%"></div>
+                                </div>
+                                <div class="skill-details">
+                                    <p>Clear technical communication, documentation, presentations</p>
+                                </div>
+                            </div>
+
+                            <div class="skill-card" data-skill="Problem Solving">
+                                <div class="skill-header">
+                                    <span class="skill-name">PROBLEM SOLVING</span>
+                                    <span class="skill-level">EXPERT</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width: 98%"></div>
+                                </div>
+                                <div class="skill-details">
+                                    <p>Debugging, optimization, creative solution development</p>
+                                </div>
+                            </div>
+
+                            <div class="skill-card" data-skill="Teamwork">
+                                <div class="skill-header">
+                                    <span class="skill-name">TEAMWORK</span>
+                                    <span class="skill-level">EXCELLENT</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width: 93%"></div>
+                                </div>
+                                <div class="skill-details">
+                                    <p>Collaborative development, code reviews, agile methodologies</p>
+                                </div>
+                            </div>
+
+                            <div class="skill-card" data-skill="Adaptability">
+                                <div class="skill-header">
+                                    <span class="skill-name">ADAPTABILITY</span>
+                                    <span class="skill-level">EXPERT</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width: 96%"></div>
+                                </div>
+                                <div class="skill-details">
+                                    <p>Learning new technologies, handling change, flexible approach</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="projects-section">
+                <div class="section-header">
+                    <h2 class="section-title">ACTIVE OPERATIONS</h2>
+                    <div class="section-subtitle">MISSION ACCOMPLISHED</div>
+                </div>
+
+                <div class="projects-container">
+                    <div class="mission-card" data-mission="01">
+                        <div class="mission-header">
+                            <div class="mission-id">OPERATION 01</div>
+                            <div class="mission-status">COMPLETED</div>
+                        </div>
+                        <div class="mission-title">MERN Stack E-Commerce Platform</div>
+                        <div class="mission-objectives">
+                            <div class="objective">Authentication System</div>
+                            <div class="objective">Admin Dashboard</div>
+                            <div class="objective">Product Management</div>
+                            <div class="objective">Payment Integration</div>
+                            <div class="objective">Responsive UI</div>
+                        </div>
+                        <div class="mission-actions">
+                            <button class="mission-btn view-details" onclick="openModal('mission-01')">VIEW OPERATION</button>
+                            <button class="mission-btn deploy-live" onclick="window.open('https://book-recommender-1-k9tk.onrender.com', '_blank')">DEPLOY LIVE</button>
+                        </div>
+                    </div>
+
+                    <div class="mission-card" data-mission="02">
+                        <div class="mission-header">
+                            <div class="mission-id">OPERATION 02</div>
+                            <div class="mission-status">COMPLETED</div>
+                        </div>
+                        <div class="mission-title">Machine Learning Systems</div>
+                        <div class="mission-objectives">
+                            <div class="objective">Crop Spoilage Prediction</div>
+                            <div class="objective">Hybrid Recommendation System</div>
+                            <div class="objective">Data Analysis</div>
+                            <div class="objective">Model Optimization</div>
+                        </div>
+                        <div class="mission-actions">
+                            <button class="mission-btn view-details" onclick="openModal('mission-02')">VIEW OPERATION</button>
+                            <button class="mission-btn deploy-live" onclick="window.open('https://book-recommender-1-k9tk.onrender.com', '_blank')">DEPLOY LIVE</button>
+                        </div>
+                    </div>
+
+                    <div class="mission-card" data-mission="03">
+                        <div class="mission-header">
+                            <div class="mission-id">OPERATION 03</div>
+                            <div class="mission-status">COMPLETED</div>
+                        </div>
+                        <div class="mission-title">Book Recommendation System</div>
+                        <div class="mission-objectives">
+                            <div class="objective">Intelligent Recommendation Engine</div>
+                            <div class="objective">Interactive UI</div>
+                            <div class="objective">Live Deployment</div>
+                            <div class="objective">User Analytics</div>
+                        </div>
+                        <div class="mission-actions">
+                            <button class="mission-btn view-details" onclick="openModal('mission-03')">VIEW OPERATION</button>
+                            <button class="mission-btn deploy-live" onclick="window.open('https://book-recommender-1-k9tk.onrender.com', '_blank')">DEPLOY LIVE</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="contact-section">
+                <div class="section-header">
+                    <h2 class="section-title">DEPLOY COMMUNICATION</h2>
+                    <div class="section-subtitle">ESTABLISHING CONNECTION</div>
+                </div>
+
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-method">
+                            <div class="contact-icon email-icon"></div>
+                            <div class="contact-details">
+                                <div class="contact-label">EMAIL</div>
+                                <div class="contact-value">arjitsahani71@gmail.com</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon instagram-icon"></div>
+                            <div class="contact-details">
+                                <div class="contact-label">INSTAGRAM</div>
+                                <div class="contact-value">jay_ari_69</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon linkedin-icon"></div>
+                            <div class="contact-details">
+                                <div class="contact-label">LINKEDIN</div>
+                                <div class="contact-value">Arjit Sahani</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="OPERATOR NAME" required>
+                                <div class="form-glow"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="SECURE CHANNEL" required>
+                                <div class="form-glow"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder="TRANSMISSION CONTENT" rows="5" required></textarea>
+                                <div class="form-glow"></div>
+                            </div>
+                            
+                            <button type="submit" class="tactical-btn form-submit">
+                                <span class="btn-text">TRANSMIT MESSAGE</span>
+                                <span class="btn-glow"></span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Mission Modal -->
+        <div id="missionModal" class="modal hidden">
+            <div class="modal-content">
+                <span class="modal-close" onclick="closeModal()">&times;</span>
+                <div class="modal-header">
+                    <div class="modal-mission-id">MISSION DETAILS</div>
+                    <div class="modal-mission-title">Operation Title</div>
+                </div>
+                <div class="modal-body">
+                    <div class="mission-tech">
+                        <div class="tech-label">TECHNOLOGY STACK</div>
+                        <div class="tech-badges">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">MongoDB</span>
+                            <span class="tech-badge">Express</span>
+                        </div>
+                    </div>
+                    <div class="mission-description">
+                        <p>Complete mission briefing and technical details will be displayed here.</p>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button class="mission-btn deploy-live">VIEW LIVE</button>
+                    <button class="mission-btn view-code">VIEW CODE</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
